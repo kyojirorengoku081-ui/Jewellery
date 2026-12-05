@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+  <meta name="description" content="Omkar Jewellers: hallmarked gold and silver jewellery, bridal sets and custom designs. Browse the collection and enquire on WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Omkar Jewellers | Fine Gold and Silver Jewellery">
+<meta property="og:description" content="Hallmarked gold and silver jewellery, bridal sets and custom designs. Enquire on WhatsApp.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1583292650898-7d22cd27ca6f?auto=format&fit=crop&w=1200&q=80">
+<meta name="theme-color" content="#c9a24a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='58' r='26' fill='none' stroke='%23c9a24a' stroke-width='8'/%3E%3Cpolygon points='50,10 64,32 36,32' fill='%23e7d29a' stroke='%23c9a24a' stroke-width='4'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Omkar Jewellers | Fine Gold and Silver Jewellery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fbf7ee;--ivory:#f5efe0;--gold:#c9a24a;--gold-l:#e7d29a;--gold-d:#9c7a2c;--silver:#b9bcc0;--grey:#6b6e72;--ink:#3a3a3c;--saffron:#e8913a;--hd:'Cormorant Garamond',Georgia,serif;--bd:'Manrope',Arial,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--bd);background:var(--cream);color:var(--ink);line-height:1.7;overflow-x:hidden}
+body.locked{overflow:hidden}
+h1,h2,h3{font-family:var(--hd);font-weight:700;color:var(--ink);line-height:1.15}
+#loader{position:fixed;inset:0;z-index:200;background:var(--cream);display:flex;align-items:center;justify-content:center;transition:opacity .8s ease,visibility .8s}
+#loader.done{opacity:0;visibility:hidden}
+.loader-mark{font-family:var(--hd);font-weight:700;font-size:clamp(2rem,7vw,3.6rem);letter-spacing:.14em;color:var(--gold-d);animation:markfade 2.2s ease-in-out forwards}
+.loader-mark small{display:block;text-align:center;font-family:var(--bd);font-weight:500;font-size:.7rem;letter-spacing:.5em;color:var(--grey);margin-top:6px}
+@keyframes markfade{0%{opacity:0;transform:scale(.96)}35%,65%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.02)}}
+header{position:fixed;top:0;left:0;width:100%;z-index:60;display:flex;justify-content:space-between;align-items:center;padding:14px 28px;background:rgba(251,247,238,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(201,162,74,.3)}
+.logo{font-family:var(--hd);font-weight:700;font-size:1.5rem;letter-spacing:.08em;color:var(--gold-d);cursor:pointer;text-decoration:none}
+.dots{background:none;border:1px solid var(--gold);color:var(--gold-d);width:44px;height:44px;border-radius:50%;font-size:1.5rem;cursor:pointer;line-height:1}
+.dots:hover{background:var(--gold);color:#fff}
+#curtain{position:fixed;top:0;left:0;width:100%;height:100vh;z-index:55;background:linear-gradient(180deg,#f3e6bf,#e7d29a 60%,#d8bd74);transform:translateY(-102%);transition:transform .8s cubic-bezier(.77,0,.18,1);display:flex;align-items:center;justify-content:center;border-bottom:4px solid var(--gold)}
+#curtain.open{transform:translateY(0)}
+#curtain ul{list-style:none;text-align:center}
+#curtain li{margin:10px 0;opacity:0;transform:translateY(-14px);transition:opacity .5s,transform .5s}
+#curtain.open li{opacity:1;transform:none}
+#curtain.open li:nth-child(1){transition-delay:.45s}
+#curtain.open li:nth-child(2){transition-delay:.55s}
+#curtain.open li:nth-child(3){transition-delay:.65s}
+#curtain.open li:nth-child(4){transition-delay:.75s}
+#curtain.open li:nth-child(5){transition-delay:.85s}
+#curtain a{font-family:var(--hd);font-weight:700;font-size:clamp(1.8rem,6vw,3rem);color:var(--ink);text-decoration:none;cursor:pointer}
+#curtain a:hover{color:#fff}
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:120px 8% 80px;background:linear-gradient(100deg,rgba(251,247,238,.95) 8%,rgba(251,247,238,.55) 55%,rgba(251,247,238,.1)),url('https://images.unsplash.com/photo-1583292650898-7d22cd27ca6f?auto=format&fit=crop&w=1800&q=80') center/cover no-repeat,#efe6cf}
+.hero-in{max-width:560px}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);margin-bottom:14px}
+.hero p{color:var(--grey);margin-bottom:26px;max-width:460px}
+.btn{display:inline-block;background:linear-gradient(135deg,#e7d29a,#c9a24a);color:#3a2d0e;font-weight:700;padding:13px 30px;border-radius:40px;border:0;text-decoration:none;cursor:pointer;font-family:var(--bd);font-size:.95rem;box-shadow:0 8px 22px rgba(201,162,74,.35);transition:transform .3s}
+.btn:hover{transform:translateY(-3px)}
+.btn.ghost{background:transparent;border:1px solid var(--gold);color:var(--gold-d);box-shadow:none}
+.btn.small{padding:8px 18px;font-size:.85rem}
+.btn.danger{background:#e9e4d8;color:#7a3b2e;box-shadow:none}
+.page-wrap{position:relative}
+section{max-width:1150px;margin:auto;padding:84px 22px}
+section h2{font-size:clamp(1.9rem,4.5vw,2.8rem);margin-bottom:8px}
+.sub{color:var(--grey);margin-bottom:34px;max-width:560px}
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s ease,transform .9s ease}
+.reveal.show{opacity:1;transform:none}
+.offer{background:linear-gradient(135deg,#f3e6bf,#e7d29a);border-radius:22px;padding:40px 34px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;border:1px solid var(--gold)}
+.offer h2{margin:0}
+.offer p{color:#4d3f17;max-width:520px}
+.trust-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.trust{background:#fff;border:1px solid rgba(201,162,74,.35);border-radius:18px;padding:26px}
+.trust h3{font-size:1.4rem;margin-bottom:6px;color:var(--gold-d)}
+.trust p{color:var(--grey);font-size:.95rem}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.filters button{background:transparent;border:1px solid var(--silver);color:var(--grey);padding:8px 18px;border-radius:30px;cursor:pointer;font-family:var(--bd)}
+.filters button.active{background:var(--gold);border-color:var(--gold);color:#3a2d0e;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:24px}
+.item{background:#fff;border:1px solid rgba(201,162,74,.3);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .4s,box-shadow .4s}
+.item:hover{transform:translateY(-8px);box-shadow:0 18px 40px rgba(156,122,44,.2)}
+.item img{width:100%;height:240px;object-fit:cover;background:var(--ivory)}
+.item .body{padding:16px 18px;flex:1}
+.cat{font-size:.75rem;letter-spacing:.14em;color:var(--silver);text-transform:uppercase}
+.item h3{font-size:1.3rem;margin:4px 0}
+.price{font-weight:700;color:var(--gold-d);font-size:1.1rem}
+.badge{display:inline-block;margin-top:8px;padding:3px 12px;border-radius:20px;font-size:.78rem;font-weight:500}
+.in{background:rgba(201,162,74,.18);color:var(--gold-d)}
+.out{background:#ececec;color:#8a8d90}
+.actions{display:flex;gap:8px;padding:0 18px 18px}
+.actions button{flex:1}
+.bride{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0;border-radius:24px;overflow:hidden;border:1px solid var(--gold)}
+.bride .pic{min-height:360px;background:url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80') center/cover,#e8913a}
+.bride .txt{padding:44px 36px;background:linear-gradient(160deg,#fdf0dc,#f7d9a8);display:flex;flex-direction:column;justify-content:center}
+.bride h2{color:#8a4a10}
+.bride p{color:#5c4420;margin:10px 0 22px}
+.bride .btn{align-self:flex-start;background:linear-gradient(135deg,#f1a95a,var(--saffron));color:#3b1d02}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+footer{text-align:center;padding:30px;color:var(--grey);border-top:1px solid rgba(201,162,74,.3);background:var(--ivory)}
+.modal-bg{display:none;position:fixed;inset:0;background:rgba(58,58,60,.55);z-index:90;align-items:center;justify-content:center;padding:20px}
+.modal-bg.open{display:flex}
+.modal{background:var(--cream);border:1px solid var(--gold);border-radius:18px;padding:26px;width:100%;max-width:420px;max-height:90vh;overflow:auto}
+.modal h3{margin-bottom:10px}
+.modal label{display:block;font-size:.85rem;margin:10px 0 4px;color:var(--grey)}
+.modal input,.modal select{width:100%;padding:10px;border-radius:8px;border:1px solid var(--silver);background:#fff;font-size:1rem;font-family:var(--bd)}
+.row{display:flex;gap:10px;margin-top:18px}
+.row .btn{flex:1;text-align:center}
+.error{color:#9c3b2b;font-size:.85rem;margin-top:8px;min-height:1.2em}
+.linkbtn{background:none;border:none;color:var(--grey);text-decoration:underline;cursor:pointer;margin-top:12px;font-size:.85rem;font-family:var(--bd)}
+.admin-bar{display:none;position:sticky;top:72px;z-index:40;margin:0 auto;max-width:1150px;background:#fff;border:1px solid var(--gold);border-radius:14px;padding:12px 18px;text-align:center}
+.admin-bar .btn{margin:4px}
+.badge.low{background:#fbead3;color:#a35a14}
+.item{cursor:pointer}
+.actions a{flex:1;text-align:center}
+.actions{padding-top:0}
+.modal textarea{width:100%;padding:10px;border-radius:8px;border:1px solid var(--silver);background:#fff;font-size:1rem;font-family:var(--bd);min-height:70px;resize:vertical}
+.modal.wide{max-width:780px}
+.pv{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.pv img{width:100%;max-height:440px;object-fit:cover;border-radius:14px;background:var(--ivory)}
+.prev{display:none;width:100%;max-height:150px;object-fit:cover;border-radius:10px;margin-top:8px}
+.toast{position:fixed;bottom:26px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;z-index:120;background:#fff;border:1px solid var(--gold);color:var(--ink);padding:12px 22px;border-radius:30px;box-shadow:0 12px 30px rgba(156,122,44,.25);transition:opacity .4s,transform .4s;max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.toast.err{border-color:#9c3b2b;color:#9c3b2b}
+@media(max-width:640px){.pv{grid-template-columns:1fr}}
+@media(max-width:640px){header{padding:12px 16px}.hero{padding:110px 6% 60px}section{padding:64px 18px}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body class="locked">
+
+<div id="loader"><div class="loader-mark">OMKAR<small>JEWELLERS</small></div></div>
+
+<header>
+<a class="logo" href="#top">OMKAR</a>
+<button class="dots" id="dots" aria-label="Open menu" aria-expanded="false">&#8942;</button>
+</header>
+
+<div id="curtain">
+<ul>
+<li><a href="#contact" data-close>Contact Us</a></li>
+<li><a href="#visit" data-close>Visit Us</a></li>
+<li><a data-wa href="https://wa.me/919800000000" target="_blank" rel="noopener">WhatsApp</a></li>
+<li><a href="#collection" data-close>Collection</a></li>
+<li><a id="adminOpen">Admin</a></li>
+</ul>
+</div>
+
+<div class="page-wrap" id="top">
+
+<div class="hero">
+<div class="hero-in">
+<h1>Jewellery made for your finest days.</h1>
+<p>Handcrafted gold and silver pieces for brides, grooms and every celebration in between.</p>
+<a href="#collection" class="btn">See the collection</a>
+</div>
+</div>
+
+<section id="offers">
+<div class="offer reveal">
+<div>
+<h2>Festive offer: 0% making charges</h2>
+<p>On all bridal sets booked this month. Free cleaning and polish for life on every piece you buy from us.</p>
+</div>
+<a data-wa href="https://wa.me/919800000000" target="_blank" rel="noopener" class="btn">Claim this offer</a>
+</div>
+</section>
+
+<section id="trust">
+<h2 class="reveal">Why families trust us</h2>
+<p class="sub reveal">Three generations of jewellers, one promise: honest gold, honest price.</p>
+<div class="trust-grid">
+<div class="trust reveal"><h3>Hallmarked purity</h3><p>Every gold piece carries a BIS hallmark and a purity certificate.</p></div>
+<div class="trust reveal"><h3>Fair prices</h3><p>Daily gold rate, clear making charges, a printed bill with every purchase.</p></div>
+<div class="trust reveal"><h3>Lifetime exchange</h3><p>Bring any Omkar piece back and exchange it at the day's rate.</p></div>
+<div class="trust reveal"><h3>Custom designs</h3><p>Tell us your idea and our craftsmen will make it by hand.</p></div>
+</div>
+</section>
+
+<section id="collection">
+<h2 class="reveal">The collection</h2>
+<p class="sub reveal">Browse our latest pieces. Visit the shop to see them in person.</p>
+<div class="admin-bar" id="adminBar">Logged in as admin.<button class="btn small" id="addBtn">Add jewellery</button><button class="btn small ghost" id="seedBtn">Load sample items</button><button class="btn small ghost" id="logoutBtn">Logout</button></div>
+<div class="filters" id="filters"></div>
+<div class="grid" id="grid"><p><div class="item"><img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=80" alt="Royal Kundan Necklace Set"><div class="body"><div class="cat">Necklace</div><h3>Royal Kundan Necklace Set</h3><div class="price">Rs. 1,85,000</div></div></div>
+<div class="item"><img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=80" alt="Gold Jhumka Earrings"><div class="body"><div class="cat">Earrings</div><h3>Gold Jhumka Earrings</h3><div class="price">Rs. 42,000</div></div></div>
+<div class="item"><img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=80" alt="Solitaire Gold Ring"><div class="body"><div class="cat">Ring</div><h3>Solitaire Gold Ring</h3><div class="price">Rs. 36,000</div></div></div>
+<div class="item"><img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=800&q=80" alt="Antique Gold Bangles (pair)"><div class="body"><div class="cat">Bangles</div><h3>Antique Gold Bangles (pair)</h3><div class="price">Rs. 98,000</div></div></div></p></div>
+</section>
+
+<section id="bridal">
+<div class="bride reveal">
+<div class="pic"></div>
+<div class="txt">
+<h2>Your wedding, in gold</h2>
+<p>Complete bridal and groom sets, from necklaces and maang tikka to kada and sherwani buttons. Come as a couple and leave smiling together.</p>
+<a data-wa href="https://wa.me/919800000000" target="_blank" rel="noopener" class="btn">Book a bridal visit</a>
+</div>
+</div>
+</section>
+
+<section id="visit">
+<h2 class="reveal">Visit us</h2>
+<div class="contact-grid">
+<div class="trust reveal"><h3>Showroom</h3><p>Demo address: 12 Main Market Road, Sample Nagar, City 000000</p></div>
+<div class="trust reveal"><h3>Timings</h3><p>Monday to Saturday, 10:00 AM to 8:00 PM. Sunday by appointment.</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="reveal">Contact us</h2>
+<div class="contact-grid">
+<div class="trust reveal"><h3>Call</h3><p>+91 98000 00000</p><p style="margin-top:12px"><a class="btn small" data-tel href="tel:+919800000000">Call now</a></p></div>
+<div class="trust reveal"><h3>WhatsApp</h3><p>Send us a message and we reply fast.</p><p style="margin-top:12px"><a class="btn small" data-wa href="https://wa.me/919800000000" target="_blank" rel="noopener">Chat on WhatsApp</a></p></div>
+<div class="trust reveal"><h3>Email</h3><p>hello@omkarjewellers.example</p></div>
+</div>
+</section>
+
+<footer>&copy; 2026 Omkar Jewellers. Demo website.</footer>
+</div>
+
+<div class="modal-bg" id="loginModal"><div class="modal">
+<h3>Admin login</h3>
+<label>Username</label><input id="email" type="text" autocomplete="off">
+<label>Password</label><input id="pass" type="password">
+<div class="error" id="loginError"></div>
+<div class="row"><button class="btn ghost" id="loginCancel">Cancel</button><button class="btn" id="loginGo">Login</button></div>
+<button class="linkbtn" id="resetBtn">Forgot password? Send reset email</button>
+</div></div>
+
+<div class="modal-bg" id="itemModal"><div class="modal">
+<h3 id="itemTitle">Add jewellery</h3>
+<label>Category (for example Necklace, Ring, Earrings)</label><input id="fCat">
+<label>Name</label><input id="fName">
+<label>Price (Rs.)</label><input id="fPrice" type="number">
+<label>Details (material, weight, purity)</label><textarea id="fDesc"></textarea>
+<label>Stock quantity</label><input id="fQty" type="number" min="0" step="1">
+<label>Upload photo (from your phone or computer)</label><input id="fFile" type="file" accept="image/*">
+<img class="prev" id="fPrev" alt="Preview">
+<label>Or paste an image link</label><input id="fImg">
+<div class="error" id="itemError"></div>
+<div class="row"><button class="btn ghost" id="itemCancel">Cancel</button><button class="btn" id="itemSave">Save</button></div>
+</div></div>
+
+<div class="modal-bg" id="viewModal"><div class="modal wide"><div id="viewBody"></div><div class="row"><button class="btn ghost" id="viewClose">Close</button></div></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script type="module">
+import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js';
+import { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged, sendPasswordResetEmail, setPersistence, browserSessionPersistence } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js';
+import { getFirestore, collection, addDoc, doc, updateDoc, deleteDoc, onSnapshot } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js';
+
+/* ===== EASY SETTINGS: change these ===== */
+const BUSINESS_NUMBER = '919800000000';   // WhatsApp number: country code + number, no plus, no spaces
+const LOW_STOCK_LIMIT = 5;                // "Low Stock" shows when quantity is this number or less
+const ADMIN_EMAIL_DOMAIN = 'omkarjewellers.admin'; // username "admin" logs in as admin@omkarjewellers.admin
+
+/* PASTE YOUR OWN FIREBASE CONFIG HERE (Project settings > Your apps > Web app) */
+const FIREBASE_CONFIG = {
+  apiKey: "AIzaSyDpbp5Zdo1TqelsTdwtmTNss-sIu4d9chM",
+  authDomain: "jewellery-demo-a672c.firebaseapp.com",
+  projectId: "jewellery-demo-a672c",
+  storageBucket: "jewellery-demo-a672c.firebasestorage.app",
+  messagingSenderId: "316629195147",
+  appId: "1:316629195147:web:826692c91fd596ca29b78e",
+};
+
+
+const $ = id => document.getElementById(id);
+const ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+const esc = s => String(s).replace(/[&<>"']/g, c => ESC[c]);
+const PH = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="#f5efe0"/><circle cx="100" cy="110" r="44" fill="none" stroke="#c9a24a" stroke-width="8"/><polygon points="100,36 120,62 80,62" fill="#e7d29a" stroke="#c9a24a" stroke-width="3"/></svg>');
+const DEMO = [
+  { cat: 'Necklace', name: 'Royal Kundan Necklace Set', price: 185000, img: 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=80', qty: 10 },
+  { cat: 'Earrings', name: 'Gold Jhumka Earrings', price: 42000, img: 'https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=80', qty: 10 },
+  { cat: 'Ring', name: 'Solitaire Gold Ring', price: 36000, img: 'https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=80', qty: 3 },
+  { cat: 'Bangles', name: 'Antique Gold Bangles (pair)', price: 98000, img: 'https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=800&q=80', qty: 10 },
+  { cat: 'Necklace', name: 'Silver Temple Choker', price: 14500, img: 'https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=800&q=80', qty: 0 },
+  { cat: 'Bridal', name: 'Bridal Maang Tikka', price: 27500, img: 'https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=800&q=80', qty: 10 }
+];
+
+let items = [], isAdmin = false, activeCat = 'All', editingId = null, ready = false, newImg = '';
+let app, auth, db, itemsRef;
+try {
+  app = initializeApp(FIREBASE_CONFIG); auth = getAuth(app); db = getFirestore(app); itemsRef = collection(db, 'jewellery'); ready = !FIREBASE_CONFIG.apiKey.startsWith('PASTE');
+  setPersistence(auth, browserSessionPersistence); // admin login ends when the browser is closed
+} catch (e) { ready = false; }
+
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('show'); io.unobserve(e.target); } }), { threshold: 0.12 });
+const reveal = () => document.querySelectorAll('.reveal:not(.show)').forEach(el => io.observe(el));
+
+/* ----- helpers ----- */
+const rs = n => 'Rs. ' + Number(n).toLocaleString('en-IN');
+const qtyOf = p => p.qty != null ? Number(p.qty) : (p.inStock ? 10 : 0); // old items without qty still work
+function stockOf(p) { // decides the badge text and colour
+  const q = qtyOf(p);
+  return q <= 0 ? { t: 'Out of Stock', c: 'out' } : q <= LOW_STOCK_LIMIT ? { t: 'Low Stock', c: 'low' } : { t: 'In Stock', c: 'in' };
+}
+function waLink(p) { // WhatsApp link with a ready message for this exact product
+  const msg = qtyOf(p) <= 0
+    ? 'Hello, I am interested in ' + p.name + ' (Price: ' + rs(p.price) + '). It shows as out of stock. When will it be back in stock?'
+    : 'Hello, I am interested in ' + p.name + ' (Price: ' + rs(p.price) + '). Is it available?';
+  return 'https://wa.me/' + BUSINESS_NUMBER + '?text=' + encodeURIComponent(msg);
+}
+let tt;
+function toast(msg, type) { // small success / error message
+  const t = $('toast'); t.textContent = msg; t.className = 'toast show ' + (type || 'ok');
+  clearTimeout(tt); tt = setTimeout(() => { t.className = 'toast'; }, 3500);
+}
+document.querySelectorAll('[data-wa]').forEach(a => { a.href = 'https://wa.me/' + BUSINESS_NUMBER; });
+document.querySelectorAll('[data-tel]').forEach(a => { a.href = 'tel:+' + BUSINESS_NUMBER; })
+  /* ----- product grid ----- */
+function render() {
+  const cats = ['All'].concat(Array.from(new Set(items.map(p => p.cat))));
+  $('filters').innerHTML = cats.map(c => '<button class="' + (c === activeCat ? 'active' : '') + '" data-c="' + esc(c) + '">' + esc(c) + '</button>').join('');
+  document.querySelectorAll('#filters button').forEach(b => { b.onclick = () => { activeCat = b.dataset.c; render(); }; });
+  const list = items.filter(p => activeCat === 'All' || p.cat === activeCat);
+  $('grid').innerHTML = list.map(p => {
+    const s = stockOf(p), i = items.indexOf(p);
+    return '<div class="item reveal" data-view="' + i + '"><img src="' + esc(p.img || PH) + '" alt="' + esc(p.name) + '" onerror="this.onerror=null;this.src=\'' + PH + '\'"><div class="body"><div class="cat">' + esc(p.cat) + '</div><h3>' + esc(p.name) + '</h3><div class="price">' + rs(p.price) + '</div><span class="badge ' + s.c + '">' + s.t + '</span></div>'
+      + '<div class="actions"><a class="btn small" target="_blank" rel="noopener" href="' + waLink(p) + '">Enquire on WhatsApp</a></div>'
+      + (isAdmin && p.id ? '<div class="actions"><button class="btn small ghost" data-edit="' + i + '">Edit</button><button class="btn small danger" data-del="' + i + '">Delete</button></div>' : '') + '</div>';
+  }).join('') || '<p>No jewellery listed yet.</p>';
+  reveal();
+  document.querySelectorAll('.item').forEach(c => { c.onclick = e => { if (!e.target.closest('a,button')) openView(items[c.dataset.view]); }; });
+  document.querySelectorAll('[data-edit]').forEach(b => { b.onclick = () => { const p = items[b.dataset.edit]; editingId = p.id; openForm(p); }; });
+  document.querySelectorAll('[data-del]').forEach(b => { b.onclick = async () => {
+    const p = items[b.dataset.del];
+    if (!confirm('Delete "' + p.name + '" from the collection?')) return;
+    try { await deleteDoc(doc(db, 'jewellery', p.id)); toast('Item deleted.'); } catch (e) { toast('Could not delete. Please log in again.', 'err'); }
+  }; });
+  $('adminBar').style.display = isAdmin ? 'block' : 'none';
+}
+
+/* ----- big product view ----- */
+function openView(p) {
+  const s = stockOf(p), q = qtyOf(p);
+  $('viewBody').innerHTML = '<div class="pv"><img src="' + esc(p.img || PH) + '" alt="' + esc(p.name) + '" onerror="this.onerror=null;this.src=\'' + PH + '\'"><div><div class="cat">' + esc(p.cat) + '</div><h3>' + esc(p.name) + '</h3><div class="price">' + rs(p.price) + '</div><span class="badge ' + s.c + '">' + s.t + '</span>'
+    + (s.c === 'low' ? '<p class="sub" style="margin:8px 0 0">Only ' + q + ' left.</p>' : '')
+    + '<p class="sub" style="margin:12px 0 18px">' + esc(p.desc || 'Handcrafted piece. Visit the shop or message us for more details.') + '</p><a class="btn" target="_blank" rel="noopener" href="' + waLink(p) + '">Enquire on WhatsApp</a></div></div>';
+  $('viewModal').classList.add('open');
+}
+$('viewClose').onclick = () => $('viewModal').classList.remove('open');
+$('viewModal').onclick = e => { if (e.target.id === 'viewModal') $('viewModal').classList.remove('open'); };
+document.addEventListener('keydown', e => { if (e.key === 'Escape') document.querySelectorAll('.modal-bg.open').forEach(m => m.classList.remove('open')); });
+
+/* ----- load products live from Firebase ----- */
+if (ready) {
+  onSnapshot(itemsRef, snap => {
+    items = snap.docs.map(d => Object.assign({ id: d.id }, d.data())).sort((a, b) => (a.cat + a.name).localeCompare(b.cat + b.name));
+    if (!items.length) items = DEMO.slice();
+    render();
+  }, () => { items = DEMO.slice(); render(); });
+  onAuthStateChanged(auth, user => { isAdmin = !!user; render(); });
+} else { items = DEMO.slice(); render(); }
+
+/* ----- admin login / logout ----- */
+const toEmail = u => u.includes('@') ? u : u + '@' + ADMIN_EMAIL_DOMAIN; // "admin" becomes admin@your-domain
+$('adminOpen').onclick = () => { closeMenu(); $('loginError').textContent = ready ? '' : 'Add your Firebase config first.'; $('loginModal').classList.add('open'); };
+$('loginCancel').onclick = () => $('loginModal').classList.remove('open');
+$('loginGo').onclick = async () => {
+  if (!ready) return;
+  const u = $('email').value.trim();
+  if (!u || !$('pass').value) { $('loginError').textContent = 'Please enter username and password.'; return; }
+  try { await signInWithEmailAndPassword(auth, toEmail(u), $('pass').value); $('loginModal').classList.remove('open'); $('pass').value = ''; toast('Welcome back. You are logged in.'); }
+  catch (e) { $('loginError').textContent = 'Wrong username or password.'; toast('Login failed.', 'err'); }
+};
+$('resetBtn').onclick = async () => {
+  const email = $('email').value.trim();
+  if (!ready) return;
+  if (!email.includes('@')) { $('loginError').textContent = 'Type the admin email in the username box first, then tap this again.'; return; }
+  try { await sendPasswordResetEmail(auth, email); $('loginError').textContent = 'If this email is the admin, a reset link was sent.'; }
+  catch (e) { $('loginError').textContent = 'Could not send the reset email.'; }
+};
+$('logoutBtn').onclick = async () => { await signOut(auth); toast('You are logged out.'); };
+
+/* ----- add / edit form ----- */
+function openForm(p) {
+  newImg = ''; $('fFile').value = ''; $('itemError').textContent = '';
+  $('itemTitle').textContent = p ? 'Edit jewellery' : 'Add jewellery';
+  $('fCat').value = p ? p.cat : ''; $('fName').value = p ? p.name : ''; $('fPrice').value = p ? p.price : '';
+  $('fQty').value = p ? qtyOf(p) : 1; $('fDesc').value = p ? (p.desc || '') : '';
+  $('fImg').value = p && p.img && !p.img.startsWith('data:') ? p.img : '';
+  $('fPrev').src = p && p.img ? p.img : ''; $('fPrev').style.display = p && p.img ? 'block' : 'none';
+  $('itemModal').classList.add('open');
+}
+$('addBtn').onclick = () => { editingId = null; openForm(null); };
+$('itemCancel').onclick = () => $('itemModal').classList.remove('open');
+
+// Shrinks the chosen photo so it is small enough to store with the product
+$('fFile').onchange = e => {
+  const f = e.target.files[0]; if (!f) return;
+  const r = new FileReader();
+  r.onload = () => {
+    const im = new Image();
+    im.onload = () => {
+      const k = Math.min(1, 900 / Math.max(im.width, im.height)), c = document.createElement('canvas');
+      c.width = Math.round(im.width * k); c.height = Math.round(im.height * k);
+      c.getContext('2d').drawImage(im, 0, 0, c.width, c.height);
+      newImg = c.toDataURL('image/jpeg', 0.78);
+      $('fPrev').src = newImg; $('fPrev').style.display = 'block';
+    };
+    im.onerror = () => toast('That file is not a valid image.', 'err');
+    im.src = r.result;
+  };
+  r.readAsDataURL(f);
+};
+
+$('itemSave').onclick = async () => {
+  const cat = $('fCat').value.trim(), name = $('fName').value.trim(), price = $('fPrice').value, qty = $('fQty').value;
+  if (!cat || !name || price === '' || qty === '') { $('itemError').textContent = 'Please fill category, name, price and quantity.'; return; }
+  if (Number(price) < 0 || Number(qty) < 0) { $('itemError').textContent = 'Price and quantity cannot be negative.'; return; }
+  const old = editingId ? (items.find(x => x.id === editingId) || {}) : {};
+  const img = newImg || $('fImg').value.trim() || old.img || '';
+  if (img.length > 900000) { $('itemError').textContent = 'Image is too large. Please choose a smaller photo.'; return; }
+  const q = Math.floor(Number(qty));
+  const data = { cat: cat, name: name, desc: $('fDesc').value.trim(), price: Number(price), qty: q, inStock: q > 0, img: img };
+  try {
+    if (editingId) { await updateDoc(doc(db, 'jewellery', editingId), data); toast('Item updated.'); }
+    else { await addDoc(itemsRef, data); toast('Item added.'); }
+    $('itemModal').classList.remove('open');
+  } catch (e) { $('itemError').textContent = 'Could not save. Please log in again.'; toast('Save failed.', 'err'); }
+};
+$('seedBtn').onclick = async () => {
+  if (!confirm('Add 6 sample items to the collection?')) return;
+  try { for (const p of DEMO) { await addDoc(itemsRef, p); } toast('Sample items added.'); }
+  catch (e) { toast('Could not add. Please log in again.', 'err'); }
+};
+
+const curtain = $('curtain'), dots = $('dots');
+function closeMenu() { curtain.classList.remove('open'); dots.setAttribute('aria-expanded', 'false'); dots.innerHTML = '&#8942;'; }
+dots.onclick = () => {
+  const open = curtain.classList.toggle('open');
+  dots.setAttribute('aria-expanded', open); dots.innerHTML = open ? '&times;' : '&#8942;';
+};
+document.querySelectorAll('[data-close]').forEach(a => a.addEventListener('click', closeMenu));
+
+window.addEventListener('load', () => {
+  setTimeout(() => { $('loader').classList.add('done'); document.body.classList.remove('locked'); reveal(); }, 2300);
+});
+reveal();
+</script>
+</body>
+</html
